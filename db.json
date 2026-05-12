@@ -1,0 +1,33 @@
+{
+  "alumnos": [
+    {
+      "nombre": "tizianoe",
+      "apellido": "carobbio",
+      "edad": 14,
+      "email": "tizianokpo23@hotmali.com",
+      "comision": "COMISION 1",
+      "activo": true,
+      "id": "8uRlhO3jKWQ"
+    },
+    {
+      "nombre": "SANTIAGO",
+      "apellido": "rpman",
+      "edad": 30,
+      "email": "romansanti321@gmail.com",
+      "comision": "COMISION 1",
+      "activo": true,
+      "id": "eV69OHbgyRE"
+    }
+  ],
+  "comisiones": [
+    {
+      "nombre": "COMISION 1",
+      "id": "COMISION 1"
+    },
+    {
+      "nombre": "COMISION 2",
+      "id": "COMISION 2"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
